@@ -145,7 +145,7 @@ echo "Always open to collaborations & internship opportunities! 🤝";
 
 <div align="center">
 
-### 🙏 Thanks for visiting my profile!
+###  Thanks for visiting my profile!
 
 [![](https://visitcount.itsvg.in/api?id=tusharsolanki7617&label=Profile%20Views&icon=5&color=6&pretty=true)](https://visitcount.itsvg.in)
 
