@@ -25,10 +25,10 @@ $tushar = [
     "name"       => "Tushar Solanki",
     "role"       => "Full Stack Developer & CS Student",
     "college"    => "RK University, Rajkot, Gujarat",
-    "semester"   => "4th Semester – Computer Engineering",
+    "semester"   => "6th Semester – Computer Engineering",
     "passion"    => ["Web Development", "UI/UX Design", "App Development"],
-    "projects"   => ["ShopVault", "Fire Detection System", "Tours & Travel System"],
-    "experience" => "Internship + GDG Rajkot Community Member",
+    "projects"   => ["ShopVault", "Fire Detection System", "Tours & Travel System", "Expense Tracker"],
+    "experience" => "3 Completed Internships (Full Stack & Web Development)",
     "goal"       => "Build impactful products & grow as a developer",
     "fun_fact"   => "I debug with coffee ☕ and fix bugs at 2AM 🌙",
 ];
@@ -66,8 +66,12 @@ echo "Always open to collaborations & internship opportunities! 🤝";
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ### 🚀 Frameworks & Libraries
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
@@ -99,6 +103,7 @@ echo "Always open to collaborations & internship opportunities! 🤝";
 | [👟 Kicks & Comfort – Shoes Store](https://github.com/tusharsolanki7617/shoes-store) | Full-stack e-commerce app with Razorpay, coupons, cart, wishlist & admin panel | PHP, MySQL, JS, Razorpay |
 | 🔥 Fire Detection System | IoT-based fire alert system with real-time notifications | Python, IoT Sensors |
 | ✈️ Tours & Travel Management | Complete travel booking & management system | PHP, MySQL |
+| 💰 Expense Tracker | Cross-platform expense tracking app with a Flutter front end and a .NET back end | Flutter, Dart, .NET, C# |
 
 </div>
 
@@ -108,10 +113,31 @@ echo "Always open to collaborations & internship opportunities! 🤝";
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tusharsolanki7617&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=tusharsolanki7617&theme=tokyonight&hide_border=true" />
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharsolanki7617&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+<a href="https://github.com/tusharsolanki7617">
+  <img width="49%" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=tusharsolanki7617&theme=tokyonight&hide_border=true" />
+</a>
+
+
+</div>
+
+---
+
+## 💼 Experience
+
+<div align="center">
+
+**Web Development Intern · Infosys Springboard (Internship 7.0, Batch 4)**
+Oct 2026 – Dec 2026 · Remote
+Completed project-based learning, mentor-led sessions, and hands-on project deliverables.
+
+**Full Stack Developer Intern · Immersive Mobile Designs**
+Dec 2024 – Apr 2025 · Remote (Ahmedabad, Gujarat)
+Completed a remote internship focused on application development, including designing and implementing features in a virtual team. Skills: Full-Stack Development, Odoo.
+
+**Full Stack Developer Intern · Codizious Technologies**
+Dec 2024 – Apr 2025 · On-site (Rajkot, Gujarat)
+Completed an on-site internship contributing to web development tasks and real-world project development.
 
 </div>
 
@@ -123,9 +149,9 @@ echo "Always open to collaborations & internship opportunities! 🤝";
 
 | 🎯 | Achievement |
 |----|------------|
-| 🏢 | **Internship** – Real-world industry experience in web development |
+| 🏢 | **Internships** – Completed three internships: Infosys Springboard, Immersive Mobile Designs, and Codizious Technologies |
 | 🌐 | **GDG Rajkot** – Active community member, attended "Build with AI: Gemini CLI & Firebase Studio" |
-| 🎓 | **RK University** – B.Tech Computer Engineering, 4th Semester |
+| 🎓 | **RK University** – B.Tech Computer Engineering, 6th Semester |
 | 🔨 | **Open Source** – Actively building & sharing projects on GitHub |
 
 </div>
@@ -135,6 +161,8 @@ echo "Always open to collaborations & internship opportunities! 🤝";
 ## 💡 What I'm Currently Up To
 
 - 🔭 Working on **full-stack web projects** with PHP & MySQL
+- 📱 Building cross-platform apps with **Flutter** and **Dart**
+- 🧾 Developing an **Expense Tracker** with **.NET** and **C#**
 - 🌱 Learning **React** and **Laravel** to level up my stack
 - 👯 Looking to **collaborate** on open source or startup ideas
 - 💬 Ask me about **PHP, MySQL, Web Dev, UI/UX Design**
